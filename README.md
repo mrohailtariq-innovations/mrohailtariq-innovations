@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="32%" align="center" valign="middle">
-      <img src="./assets/rohail-profile.jpeg" width="260" alt="MUHAMMAD ROHAIL TARIQ profile picture" />
+      <img src="./rohail-profile.jpeg" width="260" alt="MUHAMMAD ROHAIL TARIQ profile picture" />
     </td>
     <td width="68%" valign="middle">
       <h1>HI, I'M MUHAMMAD ROHAIL TARIQ.</h1>
@@ -155,6 +155,6 @@ Alongside security tooling, I also build applications that strengthen my softwar
   SETUP:
   1. Create or open the public repository named mrohailtariq-innovations.
   2. Add this README.md to the repository root.
-  3. Upload assets/rohail-profile.jpeg beside the README.
+  3. Upload rohail-profile.jpeg beside the README.
   4. Commit the files. GitHub will automatically render this as your profile README.
 -->
