@@ -4,16 +4,7 @@
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:450a0a,100:dc2626&height=180&section=header&text=MUHAMMAD%20ROHAIL%20TARIQ&fontColor=ffffff&fontSize=34&fontAlignY=35&desc=CYBERSECURITY%20%7C%20DIGITAL%20FORENSICS%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=60&descSize=14" alt="MUHAMMAD ROHAIL TARIQ profile banner" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/mrohailtariq-innovations">
-    <img src="https://komarev.com/ghpvc/?username=mrohailtariq-innovations&label=PROFILE%20VIEWS&color=8b0000&style=for-the-badge" alt="Profile views" />
-  </a>
-  <a href="https://github.com/mrohailtariq-innovations?tab=followers">
-    <img src="https://img.shields.io/github/followers/mrohailtariq-innovations?label=FOLLOWERS&style=for-the-badge&color=111827" alt="GitHub followers" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:450a0a,100:dc2626&height=180&section=header&text=MUHAMMAD%20ROHAIL%20TARIQ&fontColor=ffffff&fontSize=34&fontAlignY=35&desc=CYBERSECURITY%20%7C%20DIGITAL%20FORENSICS%20%7C%20ETHICAL%20HACKING%20%7C%20SECURITY%20LEARNING&descAlignY=60&descSize=14" alt="MUHAMMAD ROHAIL TARIQ profile banner" />
 </p>
 
 <table>
@@ -23,12 +14,12 @@
     </td>
     <td width="68%" valign="middle">
       <h1>HI, I'M MUHAMMAD ROHAIL TARIQ.</h1>
-      <h3>BUILDING TOWARD SMARTER, SAFER, AND MORE USEFUL DIGITAL SYSTEMS.</h3>
+      <h3>LEARNING, PRACTICING, AND CONTRIBUTING TO THE SECURITY COMMUNITY.</h3>
       <p>
-        I am a multidisciplinary technology enthusiast focused on cybersecurity, digital forensics, ethical hacking, blue-team security, and practical software development. I enjoy turning security concepts into hands-on tools while continuing to build modern web experiences with the MERN stack, front-end technologies, and WordPress.
+        I am a cybersecurity learner interested in digital forensics, ethical hacking, blue-team security, and practical technology projects. I use GitHub to document my learning, experiment with security concepts, and contribute useful work to the community. I also explore front-end development, MERN technologies, and WordPress as supporting areas.
       </p>
       <p>
-        My approach is simple: learn through authorized practice, understand how systems behave, build with intention, and share useful knowledge with the community.
+        My approach is simple: learn through authorized practice, understand how systems behave, be honest about what I know, and contribute useful knowledge to the community.
       </p>
       <p>
         <a href="https://www.linkedin.com/in/muhammad-rohail-tariq-9a74bb356/">LINKEDIN</a> ·
@@ -51,13 +42,13 @@
   <img src="https://img.shields.io/badge/WORDPRESS%20DEVELOPMENT-111827?style=flat-square&logo=wordpress&logoColor=21759b" alt="WordPress development" />
 </p>
 
-I am currently strengthening my skills in **defensive security, network monitoring, security posture analysis, threat detection, phishing awareness, secure application development, web interfaces, and practical security reporting**. I am especially interested in work that connects engineering discipline with real-world security outcomes.
+I am currently learning about **defensive security, network monitoring, security posture analysis, threat detection, phishing awareness, digital forensics, and practical security reporting**. I am especially interested in authorized hands-on practice, clear documentation, and opportunities to contribute to the security community.
 
 ## ABOUT ME
 
-I work across two connected spaces: **security and software**. On the security side, I explore defensive monitoring, network traffic analysis, security posture review, phishing guidance, authorized ethical-hacking practice, and digital-forensics fundamentals. On the development side, I build responsive interfaces, JavaScript applications, MERN-style solutions, and WordPress websites designed to be practical and easy to use.
+My main focus is **security learning and community contribution**. I explore defensive monitoring, network traffic analysis, security posture review, phishing guidance, authorized ethical-hacking practice, and digital-forensics fundamentals. I also use front-end, JavaScript, MERN, and WordPress projects to strengthen my technical foundations and create practical work.
 
-I am committed to continuous learning rather than inflated claims. My repositories document the experiments, tools, and applications I am using to develop stronger technical foundations.
+I am in a continuous learning phase, and I prefer to show progress through practical work rather than make exaggerated claims. My repositories document experiments, study projects, and community-oriented contributions as I develop stronger technical foundations.
 
 ## SECURITY INTERESTS
 
@@ -93,7 +84,7 @@ I am committed to continuous learning rather than inflated claims. My repositori
 
 ## FEATURED CYBERSECURITY PROJECTS
 
-These projects are the strongest match for my cybersecurity-first profile. They reflect my interest in blue-team operations, network visibility, security posture, privacy, and practical defensive tooling.
+These projects reflect the areas I am currently studying and practicing: blue-team security, network visibility, security posture, privacy, and practical defensive tooling.
 
 | PROJECT | WHAT IT REPRESENTS | STACK |
 |---|---|---|
@@ -106,7 +97,7 @@ These projects are the strongest match for my cybersecurity-first profile. They 
 
 ## OTHER PROJECTS
 
-Alongside security tooling, I also build applications that strengthen my software-engineering, user-interface, and product-development skills.
+Alongside security projects, I maintain smaller applications that help me practice interfaces, JavaScript, automation, and general technical problem-solving.
 
 | PROJECT | AREA | LINK |
 |---|---|---|
@@ -117,17 +108,6 @@ Alongside security tooling, I also build applications that strengthen my softwar
 | [URL-SAFETY-SCANNER](https://github.com/mrohailtariq-innovations/URL-Safety-Scanner) | WEB SECURITY / JAVASCRIPT | REPOSITORY |
 | [STUDENT-DASHBOARD](https://github.com/mrohailtariq-innovations/Student_Dashboard) | FRONT-END DEVELOPMENT / HTML | REPOSITORY |
 | [1ST-REPOSITORY](https://github.com/mrohailtariq-innovations/1st-Repository) | FOUNDATIONAL PROJECT | REPOSITORY |
-
-## GITHUB ACTIVITY
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrohailtariq-innovations&show_icons=true&theme=radical&hide_border=true&rank_icon=github" height="170" alt="GitHub statistics" />
-  <img src="https://streak-stats.demolab.com?user=mrohailtariq-innovations&theme=radical&hide_border=true" height="170" alt="GitHub streak statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mrohailtariq-innovations&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
-</p>
 
 ## LET'S CONNECT
 
@@ -144,7 +124,7 @@ Alongside security tooling, I also build applications that strengthen my softwar
 </p>
 
 <p align="center">
-  <strong>CYBERSECURITY MINDSET · PRACTICAL LEARNING · BUILT WITH INTENTION</strong>
+  <strong>CYBERSECURITY LEARNING · AUTHORIZED PRACTICE · COMMUNITY CONTRIBUTION</strong>
 </p>
 
 <p align="center">
